@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "releaseUrl": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/tag/v2.0.0",
   "desktop": {
     "version": "4.0.0",
-    "filename": "UltimateERP.Setup.4.0.0-20261212.exe",
-    "bytes": 179044016,
-    "sha256": "112df9588fd7712ee9b88c930ff3bbebb124c280582220a2834ab337ebb652c6",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20261212.exe",
-    "buildDate": "2026-12-12"
+    "filename": "UltimateERP.Setup.4.0.0-20261213.exe",
+    "bytes": 178042799,
+    "sha256": "63892cfe712dfbf93b2116f3fc237c38196dab481ecdb81a1cceb4cb5d42da31",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20261213.exe",
+    "buildDate": "2026-12-13"
   },
   "mobile": {
     "version": "1.0.20",
