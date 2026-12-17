@@ -3,10 +3,10 @@
   "releaseUrl": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/tag/v2.0.0",
   "desktop": {
     "version": "4.0.0",
-    "filename": "UltimateERP.Setup.4.0.0-20261217.exe",
-    "bytes": 178100590,
-    "sha256": "53d03ad431dc49e674e068f973a634aa6b83ef5a6956c0cd53660b583cdddaca",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20261217.exe",
+    "filename": "UltimateERP.Setup.4.0.0-20261217-Advance-Returns.exe",
+    "bytes": 178104885,
+    "sha256": "00bd730679bbb9ebdc6e51fda44d7b88a871eac936f6861a63e13a1152c6ef83",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20261217-Advance-Returns.exe",
     "buildDate": "2026-12-17"
   },
   "mobile": {
