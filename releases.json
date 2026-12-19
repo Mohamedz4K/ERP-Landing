@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "releaseUrl": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/tag/v2.0.0",
   "desktop": {
     "version": "4.0.0",
@@ -26,11 +26,11 @@
   },
   "restaurant": {
     "version": "4.0.0",
-    "filename": "Ultimate.Restaurant.Setup.4.0.0.2026-12-07.exe",
-    "bytes": 160718279,
-    "sha256": "b3fe179cdba90ef5bd82a1b67957ccf785400eea7afe99be0aea40dd670aaf09",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/Ultimate.Restaurant.Setup.4.0.0.2026-12-07.exe",
-    "buildDate": "2026-12-07"
+    "filename": "Ultimate.Restaurant.Setup.4.0.0.2026-12-19.exe",
+    "bytes": 160895425,
+    "sha256": "7162d24c2eaab7426df529d2328dcafa4bda14d8f98df46b5908f3537cbc325d",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/Ultimate.Restaurant.Setup.4.0.0.2026-12-19.exe",
+    "buildDate": "2026-12-19"
   },
   "archive": {
     "version": "2.1.8",
