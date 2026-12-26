@@ -3,11 +3,11 @@
   "releaseUrl": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/tag/v2.0.0",
   "desktop": {
     "version": "4.0.0",
-    "filename": "UltimateERP.Setup.4.0.0-20261219-ReturnCredit.exe",
-    "bytes": 178104833,
-    "sha256": "38df33a00f14fffff4c61a96e97d40e12b8f071cca54ed75c1d36a98a2b76e0c",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20261219-ReturnCredit.exe",
-    "buildDate": "2026-12-19"
+    "filename": "UltimateERP.Setup.4.0.0-20261226-1313.exe",
+    "bytes": 178270858,
+    "sha256": "61b7143826e437a0fdbae11dbb636385fedc9d3e19f8f245547297825c970a6e",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20261226-1313.exe",
+    "buildDate": "2026-12-26"
   },
   "mobile": {
     "version": "1.0.20",
