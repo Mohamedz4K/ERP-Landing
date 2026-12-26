@@ -38,10 +38,10 @@
   },
   "mobileLegacy": {
     "version": "1.0.20",
-    "build": 33,
-    "filename": "UltimateERP-Mobile-1.0.20-build33-legacy.apk",
-    "bytes": 142664366,
-    "sha256": "bc5567c6b223699c33a354f18bc41b4ba8acdb9ced2cffa1771e02465efb4329",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP-Mobile-1.0.20-build33-legacy.apk"
+    "build": 34,
+    "filename": "UltimateERP-Mobile-1.0.20-build34-legacy.apk",
+    "bytes": 142685334,
+    "sha256": "812474fa15b81cd3a740eeb9f853b1d0496a68629eba871f5194f7a042f33f6c",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP-Mobile-1.0.20-build34-legacy.apk"
   }
 }
