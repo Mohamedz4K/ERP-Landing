@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-26",
   "releaseUrl": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/tag/v2.0.0",
   "desktop": {
     "version": "4.0.0",
@@ -11,11 +11,11 @@
   },
   "mobile": {
     "version": "1.0.20",
-    "build": 34,
-    "filename": "UltimateERP-Mobile-1.0.20-build34.apk",
-    "bytes": 142664370,
-    "sha256": "5e77d15fdc83c8092c0cae200ed1daf9079efb94d4bf04d8e01b1a5cab6e444c",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP-Mobile-1.0.20-build34.apk"
+    "build": 35,
+    "filename": "UltimateERP-Mobile-1.0.20-build35.apk",
+    "bytes": 142685338,
+    "sha256": "0e7751a1297d14bdb518196e9925f3dc0b98e536d4ba28b989a79a6e8ed890f6",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP-Mobile-1.0.20-build35.apk"
   },
   "custom": {
     "version": "4.0.1",
