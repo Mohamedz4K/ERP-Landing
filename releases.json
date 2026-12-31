@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2027-01-01",
   "releaseUrl": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/tag/v2.0.0",
   "desktop": {
     "version": "4.0.0",
-    "filename": "UltimateERP.Setup.4.0.0-20261229-PageRecovery.exe",
-    "bytes": 178273059,
-    "sha256": "ba0655b7790253c6b624a3f1e25902857fb6f5373ac1c55357cebd948df046b5",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20261229-PageRecovery.exe",
-    "buildDate": "2026-12-29"
+    "filename": "UltimateERP.Setup.4.0.0-20270101-InvoiceNumbering.exe",
+    "bytes": 178272733,
+    "sha256": "abf19b6981103acd1b62bd09ce6edf1b932a59ff7c3c4ccbc0af13aa973f2ba1",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20270101-InvoiceNumbering.exe",
+    "buildDate": "2027-01-01"
   },
   "mobile": {
     "version": "1.0.20",
