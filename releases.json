@@ -3,19 +3,19 @@
   "releaseUrl": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/tag/v2.0.0",
   "desktop": {
     "version": "4.0.0",
-    "filename": "UltimateERP.Setup.4.0.0-20270101-InvoiceNumbering.exe",
-    "bytes": 178272733,
-    "sha256": "abf19b6981103acd1b62bd09ce6edf1b932a59ff7c3c4ccbc0af13aa973f2ba1",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20270101-InvoiceNumbering.exe",
+    "filename": "UltimateERP.Setup.4.0.0-20270101-RouteProfit.exe",
+    "bytes": 178334577,
+    "sha256": "f3426038320a7493c2a07f13ab16043e2b041ccf64b631b6a9bf501c7918e637",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP.Setup.4.0.0-20270101-RouteProfit.exe",
     "buildDate": "2027-01-01"
   },
   "mobile": {
     "version": "1.0.20",
-    "build": 35,
-    "filename": "UltimateERP-Mobile-1.0.20-build35.apk",
-    "bytes": 142685338,
-    "sha256": "0e7751a1297d14bdb518196e9925f3dc0b98e536d4ba28b989a79a6e8ed890f6",
-    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP-Mobile-1.0.20-build35.apk"
+    "build": 37,
+    "filename": "UltimateERP-Mobile-1.0.20-build37.apk",
+    "bytes": 142700162,
+    "sha256": "3da27968b9bd6daa98056fd7e4ed9e192f87bb9a6480a8f5dc08660d78143a79",
+    "url": "https://github.com/Mohamedz4K/Ultimate-ERP-Download/releases/download/v2.0.0/UltimateERP-Mobile-1.0.20-build37.apk"
   },
   "custom": {
     "version": "4.0.1",
